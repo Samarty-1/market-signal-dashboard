@@ -1,0 +1,312 @@
+{
+  "trained_at_utc": "2026-12-02T16:54:42.748012+00:00",
+  "n_rows": 29029,
+  "tickers": [
+    "AAPL",
+    "AMD",
+    "AMZN",
+    "AVGO",
+    "BA",
+    "BAC",
+    "CAT",
+    "CVX",
+    "DIA",
+    "DIS",
+    "GOOGL",
+    "GS",
+    "IWM",
+    "JNJ",
+    "JPM",
+    "KO",
+    "MCD",
+    "META",
+    "MSFT",
+    "NFLX",
+    "NVDA",
+    "PFE",
+    "PG",
+    "QQQ",
+    "SPY",
+    "TSLA",
+    "UNH",
+    "WMT",
+    "XOM"
+  ],
+  "best_model": "lightgbm",
+  "label_column": "label_next_day_up",
+  "comparison": {
+    "logistic_regression": {
+      "folds": [
+        {
+          "fold": 0,
+          "train_end": "2024-07-10",
+          "test_end": "2024-12-30",
+          "n_train": 11600,
+          "n_test": 3480,
+          "accuracy": 0.5241,
+          "roc_auc": 0.5215,
+          "precision": 0.5508,
+          "recall": 0.5496
+        },
+        {
+          "fold": 1,
+          "train_end": "2024-12-30",
+          "test_end": "2025-06-25",
+          "n_train": 15080,
+          "n_test": 3480,
+          "accuracy": 0.5078,
+          "roc_auc": 0.5021,
+          "precision": 0.5388,
+          "recall": 0.5795
+        },
+        {
+          "fold": 2,
+          "train_end": "2025-06-25",
+          "test_end": "2025-12-15",
+          "n_train": 18560,
+          "n_test": 3480,
+          "accuracy": 0.4968,
+          "roc_auc": 0.5057,
+          "precision": 0.5351,
+          "recall": 0.4392
+        },
+        {
+          "fold": 3,
+          "train_end": "2025-12-15",
+          "test_end": "2026-06-09",
+          "n_train": 22040,
+          "n_test": 3480,
+          "accuracy": 0.5043,
+          "roc_auc": 0.5046,
+          "precision": 0.5233,
+          "recall": 0.5518
+        },
+        {
+          "fold": 4,
+          "train_end": "2026-06-09",
+          "test_end": "2026-11-30",
+          "n_train": 25520,
+          "n_test": 3480,
+          "accuracy": 0.5155,
+          "roc_auc": 0.5154,
+          "precision": 0.5159,
+          "recall": 0.6025
+        }
+      ],
+      "mean_accuracy": 0.5097,
+      "mean_roc_auc": 0.5099,
+      "mean_precision": 0.5328,
+      "mean_recall": 0.5445
+    },
+    "random_forest": {
+      "folds": [
+        {
+          "fold": 0,
+          "train_end": "2024-07-10",
+          "test_end": "2024-12-30",
+          "n_train": 11600,
+          "n_test": 3480,
+          "accuracy": 0.5164,
+          "roc_auc": 0.5219,
+          "precision": 0.5388,
+          "recall": 0.6028
+        },
+        {
+          "fold": 1,
+          "train_end": "2024-12-30",
+          "test_end": "2025-06-25",
+          "n_train": 15080,
+          "n_test": 3480,
+          "accuracy": 0.494,
+          "roc_auc": 0.4794,
+          "precision": 0.5254,
+          "recall": 0.5987
+        },
+        {
+          "fold": 2,
+          "train_end": "2025-06-25",
+          "test_end": "2025-12-15",
+          "n_train": 18560,
+          "n_test": 3480,
+          "accuracy": 0.5132,
+          "roc_auc": 0.5274,
+          "precision": 0.5505,
+          "recall": 0.4812
+        },
+        {
+          "fold": 3,
+          "train_end": "2025-12-15",
+          "test_end": "2026-06-09",
+          "n_train": 22040,
+          "n_test": 3480,
+          "accuracy": 0.4968,
+          "roc_auc": 0.5021,
+          "precision": 0.5157,
+          "recall": 0.5711
+        },
+        {
+          "fold": 4,
+          "train_end": "2026-06-09",
+          "test_end": "2026-11-30",
+          "n_train": 25520,
+          "n_test": 3480,
+          "accuracy": 0.504,
+          "roc_auc": 0.5027,
+          "precision": 0.5062,
+          "recall": 0.582
+        }
+      ],
+      "mean_accuracy": 0.5049,
+      "mean_roc_auc": 0.5067,
+      "mean_precision": 0.5273,
+      "mean_recall": 0.5672
+    },
+    "lightgbm": {
+      "folds": [
+        {
+          "fold": 0,
+          "train_end": "2024-07-10",
+          "test_end": "2024-12-30",
+          "n_train": 11600,
+          "n_test": 3480,
+          "accuracy": 0.5147,
+          "roc_auc": 0.5209,
+          "precision": 0.54,
+          "recall": 0.5643
+        },
+        {
+          "fold": 1,
+          "train_end": "2024-12-30",
+          "test_end": "2025-06-25",
+          "n_train": 15080,
+          "n_test": 3480,
+          "accuracy": 0.5017,
+          "roc_auc": 0.5038,
+          "precision": 0.535,
+          "recall": 0.5527
+        },
+        {
+          "fold": 2,
+          "train_end": "2025-06-25",
+          "test_end": "2025-12-15",
+          "n_train": 18560,
+          "n_test": 3480,
+          "accuracy": 0.5106,
+          "roc_auc": 0.5173,
+          "precision": 0.5483,
+          "recall": 0.4731
+        },
+        {
+          "fold": 3,
+          "train_end": "2025-12-15",
+          "test_end": "2026-06-09",
+          "n_train": 22040,
+          "n_test": 3480,
+          "accuracy": 0.4991,
+          "roc_auc": 0.5025,
+          "precision": 0.5185,
+          "recall": 0.5491
+        },
+        {
+          "fold": 4,
+          "train_end": "2026-06-09",
+          "test_end": "2026-11-30",
+          "n_train": 25520,
+          "n_test": 3480,
+          "accuracy": 0.4951,
+          "roc_auc": 0.5053,
+          "precision": 0.4984,
+          "recall": 0.5317
+        }
+      ],
+      "mean_accuracy": 0.5042,
+      "mean_roc_auc": 0.51,
+      "mean_precision": 0.528,
+      "mean_recall": 0.5342
+    },
+    "xgboost": {
+      "folds": [
+        {
+          "fold": 0,
+          "train_end": "2024-07-10",
+          "test_end": "2024-12-30",
+          "n_train": 11600,
+          "n_test": 3480,
+          "accuracy": 0.5201,
+          "roc_auc": 0.5257,
+          "precision": 0.5371,
+          "recall": 0.6793
+        },
+        {
+          "fold": 1,
+          "train_end": "2024-12-30",
+          "test_end": "2025-06-25",
+          "n_train": 15080,
+          "n_test": 3480,
+          "accuracy": 0.5138,
+          "roc_auc": 0.4964,
+          "precision": 0.5345,
+          "recall": 0.7335
+        },
+        {
+          "fold": 2,
+          "train_end": "2025-06-25",
+          "test_end": "2025-12-15",
+          "n_train": 18560,
+          "n_test": 3480,
+          "accuracy": 0.5233,
+          "roc_auc": 0.5227,
+          "precision": 0.5401,
+          "recall": 0.7207
+        },
+        {
+          "fold": 3,
+          "train_end": "2025-12-15",
+          "test_end": "2026-06-09",
+          "n_train": 22040,
+          "n_test": 3480,
+          "accuracy": 0.5112,
+          "roc_auc": 0.4962,
+          "precision": 0.5216,
+          "recall": 0.7508
+        },
+        {
+          "fold": 4,
+          "train_end": "2026-06-09",
+          "test_end": "2026-11-30",
+          "n_train": 25520,
+          "n_test": 3480,
+          "accuracy": 0.4997,
+          "roc_auc": 0.4986,
+          "precision": 0.5018,
+          "recall": 0.775
+        }
+      ],
+      "mean_accuracy": 0.5136,
+      "mean_roc_auc": 0.5079,
+      "mean_precision": 0.527,
+      "mean_recall": 0.7319
+    }
+  },
+  "feature_importance": {
+    "volume_change": 631.0,
+    "return_1d": 609.0,
+    "return_5d": 554.0,
+    "log_dollar_volume": 551.0,
+    "macd_hist": 516.0,
+    "volatility_10d": 493.0,
+    "mom_63d": 481.0,
+    "mom_12m_skip1m": 460.0,
+    "sma_10_ratio": 441.0,
+    "volatility_60d": 437.0,
+    "volatility_20d": 435.0,
+    "mom_126d": 435.0,
+    "mom_21d": 373.0,
+    "sma_20_ratio": 362.0,
+    "amihud_illiquidity": 360.0,
+    "rsi_14": 339.0,
+    "sma_50_ratio": 326.0,
+    "macd_signal": 306.0,
+    "macd": 304.0
+  }
+}
