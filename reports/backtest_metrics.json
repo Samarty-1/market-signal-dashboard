@@ -1,5 +1,5 @@
 {
-  "model": "logistic_regression",
+  "model": "lightgbm",
   "threshold": 0.5,
   "position_sizing": "binary",
   "cost_bps": 5.0,
@@ -8,493 +8,493 @@
     "AAPL": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.2835,
-        "annualized_return": 0.1105,
-        "annualized_vol": 0.2574,
-        "sharpe": 0.535,
-        "max_drawdown": -0.3022
+        "total_return": 0.0671,
+        "annualized_return": 0.0277,
+        "annualized_vol": 0.2395,
+        "sharpe": 0.2326,
+        "max_drawdown": -0.3155
       },
       "buy_hold": {
-        "total_return": 0.5426,
-        "annualized_return": 0.1997,
-        "annualized_vol": 0.2779,
-        "sharpe": 0.7933,
+        "total_return": 0.5956,
+        "annualized_return": 0.2168,
+        "annualized_vol": 0.2776,
+        "sharpe": 0.8449,
         "max_drawdown": -0.3336
       }
     },
     "AMD": {
       "n_days": 600,
       "strategy": {
-        "total_return": 1.0315,
-        "annualized_return": 0.3467,
-        "annualized_vol": 0.4049,
-        "sharpe": 0.9349,
-        "max_drawdown": -0.2871
+        "total_return": -0.265,
+        "annualized_return": -0.1213,
+        "annualized_vol": 0.4589,
+        "sharpe": -0.0519,
+        "max_drawdown": -0.4632
       },
       "buy_hold": {
-        "total_return": 1.6889,
-        "annualized_return": 0.515,
+        "total_return": 1.6896,
+        "annualized_return": 0.5152,
         "annualized_vol": 0.6592,
-        "sharpe": 0.9559,
+        "sharpe": 0.956,
         "max_drawdown": -0.5474
       }
     },
     "AMZN": {
       "n_days": 600,
       "strategy": {
-        "total_return": -0.0047,
-        "annualized_return": -0.002,
-        "annualized_vol": 0.2664,
-        "sharpe": 0.1251,
-        "max_drawdown": -0.282
+        "total_return": 0.0087,
+        "annualized_return": 0.0037,
+        "annualized_vol": 0.2566,
+        "sharpe": 0.1418,
+        "max_drawdown": -0.2577
       },
       "buy_hold": {
-        "total_return": 0.3583,
-        "annualized_return": 0.1372,
-        "annualized_vol": 0.3437,
-        "sharpe": 0.5443,
+        "total_return": 0.4119,
+        "annualized_return": 0.1559,
+        "annualized_vol": 0.3435,
+        "sharpe": 0.5918,
         "max_drawdown": -0.3088
       }
     },
     "AVGO": {
       "n_days": 600,
       "strategy": {
-        "total_return": 1.7333,
-        "annualized_return": 0.5255,
-        "annualized_vol": 0.4541,
-        "sharpe": 1.1525,
-        "max_drawdown": -0.3279
+        "total_return": 2.4903,
+        "annualized_return": 0.6905,
+        "annualized_vol": 0.3775,
+        "sharpe": 1.5751,
+        "max_drawdown": -0.2135
       },
       "buy_hold": {
-        "total_return": 1.0299,
-        "annualized_return": 0.3463,
-        "annualized_vol": 0.542,
-        "sharpe": 0.8175,
+        "total_return": 0.9841,
+        "annualized_return": 0.3334,
+        "annualized_vol": 0.5417,
+        "sharpe": 0.7999,
         "max_drawdown": -0.4115
       }
     },
     "BA": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.2853,
-        "annualized_return": 0.1112,
-        "annualized_vol": 0.2447,
-        "sharpe": 0.5524,
-        "max_drawdown": -0.1867
+        "total_return": 0.2344,
+        "annualized_return": 0.0925,
+        "annualized_vol": 0.278,
+        "sharpe": 0.4559,
+        "max_drawdown": -0.2374
       },
       "buy_hold": {
-        "total_return": -0.1074,
-        "annualized_return": -0.0466,
-        "annualized_vol": 0.3604,
-        "sharpe": 0.0472,
+        "total_return": -0.0905,
+        "annualized_return": -0.0391,
+        "annualized_vol": 0.36,
+        "sharpe": 0.0688,
         "max_drawdown": -0.3818
       }
     },
     "BAC": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.0922,
-        "annualized_return": 0.0377,
-        "annualized_vol": 0.1121,
-        "sharpe": 0.3862,
-        "max_drawdown": -0.1229
+        "total_return": -0.1619,
+        "annualized_return": -0.0715,
+        "annualized_vol": 0.1953,
+        "sharpe": -0.2814,
+        "max_drawdown": -0.2807
       },
       "buy_hold": {
-        "total_return": 0.121,
-        "annualized_return": 0.0491,
-        "annualized_vol": 0.2488,
-        "sharpe": 0.318,
+        "total_return": 0.1462,
+        "annualized_return": 0.059,
+        "annualized_vol": 0.2484,
+        "sharpe": 0.3558,
         "max_drawdown": -0.2751
       }
     },
     "CAT": {
       "n_days": 600,
       "strategy": {
-        "total_return": -0.1255,
-        "annualized_return": -0.0547,
-        "annualized_vol": 0.275,
-        "sharpe": -0.0671,
-        "max_drawdown": -0.4504
+        "total_return": 0.3024,
+        "annualized_return": 0.1174,
+        "annualized_vol": 0.2683,
+        "sharpe": 0.5475,
+        "max_drawdown": -0.4007
       },
       "buy_hold": {
-        "total_return": 0.6252,
-        "annualized_return": 0.2263,
+        "total_return": 0.6324,
+        "annualized_return": 0.2285,
         "annualized_vol": 0.3645,
-        "sharpe": 0.7411,
+        "sharpe": 0.7463,
         "max_drawdown": -0.5186
       }
     },
     "CVX": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.2528,
-        "annualized_return": 0.0993,
-        "annualized_vol": 0.1511,
-        "sharpe": 0.7022,
-        "max_drawdown": -0.1769
+        "total_return": 1.0323,
+        "annualized_return": 0.347,
+        "annualized_vol": 0.1545,
+        "sharpe": 2.0062,
+        "max_drawdown": -0.0812
       },
       "buy_hold": {
-        "total_return": 0.4568,
-        "annualized_return": 0.1712,
+        "total_return": 0.4531,
+        "annualized_return": 0.1699,
         "annualized_vol": 0.2405,
-        "sharpe": 0.7781,
+        "sharpe": 0.7737,
         "max_drawdown": -0.2081
       }
     },
     "DIA": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.3202,
-        "annualized_return": 0.1237,
-        "annualized_vol": 0.1502,
-        "sharpe": 0.8516,
-        "max_drawdown": -0.1583
+        "total_return": -0.0064,
+        "annualized_return": -0.0027,
+        "annualized_vol": 0.1231,
+        "sharpe": 0.0391,
+        "max_drawdown": -0.1369
       },
       "buy_hold": {
-        "total_return": 0.2691,
-        "annualized_return": 0.1053,
-        "annualized_vol": 0.1515,
-        "sharpe": 0.7363,
+        "total_return": 0.2933,
+        "annualized_return": 0.1141,
+        "annualized_vol": 0.1513,
+        "sharpe": 0.7894,
         "max_drawdown": -0.1595
       }
     },
     "DIS": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.0708,
-        "annualized_return": 0.0292,
-        "annualized_vol": 0.1344,
-        "sharpe": 0.2787,
-        "max_drawdown": -0.1259
+        "total_return": -0.2247,
+        "annualized_return": -0.1014,
+        "annualized_vol": 0.1868,
+        "sharpe": -0.4797,
+        "max_drawdown": -0.4151
       },
       "buy_hold": {
-        "total_return": 0.398,
-        "annualized_return": 0.1511,
+        "total_return": 0.4069,
+        "annualized_return": 0.1542,
         "annualized_vol": 0.2756,
-        "sharpe": 0.6477,
+        "sharpe": 0.6574,
         "max_drawdown": -0.302
       }
     },
     "GOOGL": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.0209,
-        "annualized_return": 0.0087,
-        "annualized_vol": 0.308,
-        "sharpe": 0.1822,
-        "max_drawdown": -0.3131
+        "total_return": 0.0972,
+        "annualized_return": 0.0397,
+        "annualized_vol": 0.25,
+        "sharpe": 0.2798,
+        "max_drawdown": -0.2338
       },
       "buy_hold": {
-        "total_return": 0.6041,
-        "annualized_return": 0.2196,
-        "annualized_vol": 0.328,
-        "sharpe": 0.7691,
+        "total_return": 0.616,
+        "annualized_return": 0.2233,
+        "annualized_vol": 0.3279,
+        "sharpe": 0.7788,
         "max_drawdown": -0.3403
       }
     },
     "GS": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.1796,
-        "annualized_return": 0.0718,
-        "annualized_vol": 0.2813,
-        "sharpe": 0.3861,
-        "max_drawdown": -0.3103
+        "total_return": -0.0557,
+        "annualized_return": -0.0238,
+        "annualized_vol": 0.2371,
+        "sharpe": 0.017,
+        "max_drawdown": -0.3244
       },
       "buy_hold": {
-        "total_return": 0.6804,
-        "annualized_return": 0.2436,
-        "annualized_vol": 0.3264,
-        "sharpe": 0.8303,
+        "total_return": 0.7458,
+        "annualized_return": 0.2637,
+        "annualized_vol": 0.3257,
+        "sharpe": 0.8807,
         "max_drawdown": -0.3103
       }
     },
     "IWM": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.0084,
-        "annualized_return": 0.0035,
-        "annualized_vol": 0.1337,
-        "sharpe": 0.0927,
-        "max_drawdown": -0.1494
+        "total_return": 0.1357,
+        "annualized_return": 0.0549,
+        "annualized_vol": 0.1652,
+        "sharpe": 0.4057,
+        "max_drawdown": -0.1888
       },
       "buy_hold": {
-        "total_return": 0.2514,
-        "annualized_return": 0.0988,
-        "annualized_vol": 0.2142,
-        "sharpe": 0.5466,
+        "total_return": 0.2716,
+        "annualized_return": 0.1062,
+        "annualized_vol": 0.2138,
+        "sharpe": 0.5786,
         "max_drawdown": -0.275
       }
     },
     "JNJ": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.2944,
-        "annualized_return": 0.1145,
-        "annualized_vol": 0.0826,
-        "sharpe": 1.3539,
-        "max_drawdown": -0.0661
+        "total_return": 0.1303,
+        "annualized_return": 0.0528,
+        "annualized_vol": 0.1315,
+        "sharpe": 0.4568,
+        "max_drawdown": -0.1493
       },
       "buy_hold": {
-        "total_return": 0.8289,
-        "annualized_return": 0.2886,
-        "annualized_vol": 0.1972,
-        "sharpe": 1.385,
+        "total_return": 0.8421,
+        "annualized_return": 0.2925,
+        "annualized_vol": 0.1971,
+        "sharpe": 1.4007,
         "max_drawdown": -0.1445
       }
     },
     "JPM": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.5469,
-        "annualized_return": 0.2011,
-        "annualized_vol": 0.2457,
-        "sharpe": 0.8683,
-        "max_drawdown": -0.2377
+        "total_return": 0.3416,
+        "annualized_return": 0.1314,
+        "annualized_vol": 0.209,
+        "sharpe": 0.6946,
+        "max_drawdown": -0.2039
       },
       "buy_hold": {
-        "total_return": 0.52,
-        "annualized_return": 0.1923,
-        "annualized_vol": 0.2468,
-        "sharpe": 0.8358,
+        "total_return": 0.5537,
+        "annualized_return": 0.2033,
+        "annualized_vol": 0.246,
+        "sharpe": 0.8751,
         "max_drawdown": -0.2442
       }
     },
     "KO": {
       "n_days": 600,
       "strategy": {
-        "total_return": -0.0283,
-        "annualized_return": -0.012,
-        "annualized_vol": 0.0495,
-        "sharpe": -0.2187,
-        "max_drawdown": -0.0734
+        "total_return": -0.0966,
+        "annualized_return": -0.0418,
+        "annualized_vol": 0.1037,
+        "sharpe": -0.3597,
+        "max_drawdown": -0.1508
       },
       "buy_hold": {
-        "total_return": 0.5817,
-        "annualized_return": 0.2124,
+        "total_return": 0.5939,
+        "annualized_return": 0.2163,
         "annualized_vol": 0.1772,
-        "sharpe": 1.1756,
+        "sharpe": 1.1935,
         "max_drawdown": -0.155
       }
     },
     "MCD": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.0791,
-        "annualized_return": 0.0325,
-        "annualized_vol": 0.0938,
-        "sharpe": 0.3877,
-        "max_drawdown": -0.0923
+        "total_return": 0.0139,
+        "annualized_return": 0.0058,
+        "annualized_vol": 0.1333,
+        "sharpe": 0.1102,
+        "max_drawdown": -0.2044
       },
       "buy_hold": {
-        "total_return": 0.1571,
-        "annualized_return": 0.0632,
+        "total_return": 0.1608,
+        "annualized_return": 0.0646,
         "annualized_vol": 0.1949,
-        "sharpe": 0.4117,
+        "sharpe": 0.4185,
         "max_drawdown": -0.3098
       }
     },
     "META": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.2042,
-        "annualized_return": 0.0812,
-        "annualized_vol": 0.3552,
-        "sharpe": 0.3964,
-        "max_drawdown": -0.4389
+        "total_return": 0.1255,
+        "annualized_return": 0.0509,
+        "annualized_vol": 0.3136,
+        "sharpe": 0.3138,
+        "max_drawdown": -0.3788
       },
       "buy_hold": {
-        "total_return": 0.4188,
-        "annualized_return": 0.1583,
-        "annualized_vol": 0.3887,
-        "sharpe": 0.5708,
+        "total_return": 0.3987,
+        "annualized_return": 0.1513,
+        "annualized_vol": 0.3884,
+        "sharpe": 0.5555,
         "max_drawdown": -0.3415
       }
     },
     "MSFT": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.1972,
-        "annualized_return": 0.0785,
-        "annualized_vol": 0.2566,
-        "sharpe": 0.4203,
-        "max_drawdown": -0.3113
+        "total_return": 0.173,
+        "annualized_return": 0.0693,
+        "annualized_vol": 0.2365,
+        "sharpe": 0.3991,
+        "max_drawdown": -0.2013
       },
       "buy_hold": {
-        "total_return": 0.0542,
-        "annualized_return": 0.0224,
-        "annualized_vol": 0.285,
-        "sharpe": 0.2184,
+        "total_return": 0.1041,
+        "annualized_return": 0.0425,
+        "annualized_vol": 0.2861,
+        "sharpe": 0.2866,
         "max_drawdown": -0.345
       }
     },
     "NFLX": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.0274,
-        "annualized_return": 0.0114,
-        "annualized_vol": 0.2586,
-        "sharpe": 0.1725,
-        "max_drawdown": -0.3893
+        "total_return": 0.0415,
+        "annualized_return": 0.0172,
+        "annualized_vol": 0.2714,
+        "sharpe": 0.1986,
+        "max_drawdown": -0.3691
       },
       "buy_hold": {
-        "total_return": -0.0891,
-        "annualized_return": -0.0384,
+        "total_return": -0.0753,
+        "annualized_return": -0.0324,
         "annualized_vol": 0.3394,
-        "sharpe": 0.0535,
+        "sharpe": 0.0721,
         "max_drawdown": -0.5764
       }
     },
     "NVDA": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.1374,
-        "annualized_return": 0.0556,
-        "annualized_vol": 0.518,
-        "sharpe": 0.3576,
-        "max_drawdown": -0.4694
+        "total_return": -0.0629,
+        "annualized_return": -0.0269,
+        "annualized_vol": 0.4153,
+        "sharpe": 0.1428,
+        "max_drawdown": -0.5408
       },
       "buy_hold": {
-        "total_return": 0.114,
-        "annualized_return": 0.0464,
-        "annualized_vol": 0.5205,
-        "sharpe": 0.3416,
+        "total_return": 0.0771,
+        "annualized_return": 0.0317,
+        "annualized_vol": 0.5203,
+        "sharpe": 0.3143,
         "max_drawdown": -0.4753
       }
     },
     "PFE": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.0,
-        "annualized_return": 0.0,
-        "annualized_vol": 0.0,
-        "sharpe": 0.0,
-        "max_drawdown": 0.0
+        "total_return": 0.0406,
+        "annualized_return": 0.0168,
+        "annualized_vol": 0.1419,
+        "sharpe": 0.1881,
+        "max_drawdown": -0.1899
       },
       "buy_hold": {
-        "total_return": 0.1348,
-        "annualized_return": 0.0545,
-        "annualized_vol": 0.2357,
-        "sharpe": 0.3427,
+        "total_return": 0.1395,
+        "annualized_return": 0.0564,
+        "annualized_vol": 0.2356,
+        "sharpe": 0.3501,
         "max_drawdown": -0.29
       }
     },
     "PG": {
       "n_days": 600,
       "strategy": {
-        "total_return": -0.0847,
-        "annualized_return": -0.0365,
-        "annualized_vol": 0.1731,
-        "sharpe": -0.128,
-        "max_drawdown": -0.2291
+        "total_return": -0.2656,
+        "annualized_return": -0.1216,
+        "annualized_vol": 0.1406,
+        "sharpe": -0.8512,
+        "max_drawdown": -0.3715
       },
       "buy_hold": {
-        "total_return": 0.115,
-        "annualized_return": 0.0468,
-        "annualized_vol": 0.1943,
-        "sharpe": 0.3325,
+        "total_return": 0.1236,
+        "annualized_return": 0.0502,
+        "annualized_vol": 0.1942,
+        "sharpe": 0.3491,
         "max_drawdown": -0.2115
       }
     },
     "QQQ": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.3655,
-        "annualized_return": 0.1398,
-        "annualized_vol": 0.2327,
-        "sharpe": 0.6782,
-        "max_drawdown": -0.2277
+        "total_return": 0.173,
+        "annualized_return": 0.0693,
+        "annualized_vol": 0.2121,
+        "sharpe": 0.4212,
+        "max_drawdown": -0.2121
       },
       "buy_hold": {
-        "total_return": 0.3525,
-        "annualized_return": 0.1352,
+        "total_return": 0.3707,
+        "annualized_return": 0.1416,
         "annualized_vol": 0.2328,
-        "sharpe": 0.6607,
+        "sharpe": 0.6847,
         "max_drawdown": -0.2277
       }
     },
     "SPY": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.3337,
-        "annualized_return": 0.1286,
-        "annualized_vol": 0.1706,
-        "sharpe": 0.7937,
-        "max_drawdown": -0.1876
+        "total_return": 0.0973,
+        "annualized_return": 0.0398,
+        "annualized_vol": 0.1584,
+        "sharpe": 0.3248,
+        "max_drawdown": -0.1788
       },
       "buy_hold": {
-        "total_return": 0.3288,
-        "annualized_return": 0.1268,
-        "annualized_vol": 0.1707,
-        "sharpe": 0.7844,
+        "total_return": 0.345,
+        "annualized_return": 0.1326,
+        "annualized_vol": 0.1706,
+        "sharpe": 0.8146,
         "max_drawdown": -0.1876
       }
     },
     "TSLA": {
       "n_days": 600,
       "strategy": {
-        "total_return": -0.0702,
-        "annualized_return": -0.0301,
-        "annualized_vol": 0.3119,
-        "sharpe": 0.0551,
-        "max_drawdown": -0.3464
+        "total_return": 0.1348,
+        "annualized_return": 0.0545,
+        "annualized_vol": 0.429,
+        "sharpe": 0.3369,
+        "max_drawdown": -0.4101
       },
       "buy_hold": {
-        "total_return": 0.4814,
-        "annualized_return": 0.1794,
+        "total_return": 0.4633,
+        "annualized_return": 0.1734,
         "annualized_vol": 0.6009,
-        "sharpe": 0.5724,
+        "sharpe": 0.5639,
         "max_drawdown": -0.5377
       }
     },
     "UNH": {
       "n_days": 600,
       "strategy": {
-        "total_return": -0.1078,
-        "annualized_return": -0.0468,
-        "annualized_vol": 0.2541,
-        "sharpe": -0.0582,
-        "max_drawdown": -0.4225
+        "total_return": -0.1585,
+        "annualized_return": -0.0699,
+        "annualized_vol": 0.2671,
+        "sharpe": -0.1337,
+        "max_drawdown": -0.3979
       },
       "buy_hold": {
-        "total_return": -0.3373,
-        "annualized_return": -0.1587,
-        "annualized_vol": 0.4045,
-        "sharpe": -0.2151,
+        "total_return": -0.3212,
+        "annualized_return": -0.1502,
+        "annualized_vol": 0.4044,
+        "sharpe": -0.1903,
         "max_drawdown": -0.6139
       }
     },
     "WMT": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.9128,
-        "annualized_return": 0.3131,
-        "annualized_vol": 0.2432,
-        "sharpe": 1.242,
-        "max_drawdown": -0.2334
+        "total_return": 0.1897,
+        "annualized_return": 0.0757,
+        "annualized_vol": 0.1994,
+        "sharpe": 0.4654,
+        "max_drawdown": -0.2397
       },
       "buy_hold": {
-        "total_return": 0.8074,
-        "annualized_return": 0.2822,
+        "total_return": 0.8213,
+        "annualized_return": 0.2863,
         "annualized_vol": 0.2463,
-        "sharpe": 1.1329,
+        "sharpe": 1.1459,
         "max_drawdown": -0.2334
       }
     },
     "XOM": {
       "n_days": 600,
       "strategy": {
-        "total_return": 0.1078,
-        "annualized_return": 0.0439,
-        "annualized_vol": 0.1142,
-        "sharpe": 0.4333,
-        "max_drawdown": -0.1582
+        "total_return": 0.0185,
+        "annualized_return": 0.0077,
+        "annualized_vol": 0.1682,
+        "sharpe": 0.1299,
+        "max_drawdown": -0.2553
       },
       "buy_hold": {
-        "total_return": 0.4908,
-        "annualized_return": 0.1826,
-        "annualized_vol": 0.2475,
-        "sharpe": 0.8019,
+        "total_return": 0.4816,
+        "annualized_return": 0.1795,
+        "annualized_vol": 0.2474,
+        "sharpe": 0.7916,
         "max_drawdown": -0.2011
       }
     }
@@ -502,17 +502,17 @@
   "portfolio": {
     "n_days": 600,
     "strategy": {
-      "total_return": 0.2696,
-      "annualized_return": 0.1054,
-      "annualized_vol": 0.1264,
-      "sharpe": 0.8556,
-      "max_drawdown": -0.141
+      "total_return": 0.1609,
+      "annualized_return": 0.0647,
+      "annualized_vol": 0.115,
+      "sharpe": 0.6018,
+      "max_drawdown": -0.1319
     },
     "buy_hold": {
-      "total_return": 0.5049,
-      "annualized_return": 0.1873,
-      "annualized_vol": 0.1667,
-      "sharpe": 1.1128,
+      "total_return": 0.5195,
+      "annualized_return": 0.1921,
+      "annualized_vol": 0.1666,
+      "sharpe": 1.1377,
       "max_drawdown": -0.1938
     }
   }
