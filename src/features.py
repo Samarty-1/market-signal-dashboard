@@ -142,12 +142,17 @@ def add_cross_sectional_label(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def build_feature_dataset(prices: pd.DataFrame) -> pd.DataFrame:
-    """Apply feature engineering per ticker and drop indicator warm-up / label NaN rows."""
+def build_feature_dataset(prices: pd.DataFrame, labeled: bool = True) -> pd.DataFrame:
+    """Apply feature engineering per ticker and drop indicator warm-up / label NaN rows.
+
+    ``labeled=False`` keeps the newest day, whose next-day outcome is not known yet: the row a
+    live prediction is made from. Training and backtests must leave it True.
+    """
     enriched = pd.concat(
         [add_features_for_ticker(group) for _, group in prices.groupby("ticker", sort=False)],
         ignore_index=True,
     )
     enriched = add_cross_sectional_label(enriched)
-    required = FEATURE_COLUMNS + ["label_next_day_up", "label_beat_median_next_day"]
+    labels = ["label_next_day_up", "label_beat_median_next_day"]
+    required = FEATURE_COLUMNS + (labels if labeled else [])
     return enriched.dropna(subset=required).reset_index(drop=True)

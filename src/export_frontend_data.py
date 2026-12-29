@@ -80,7 +80,7 @@ def _live_snapshot(model, tickers: list[str]) -> dict[str, dict]:
     for ticker in tickers:
         try:
             prices = fetch_prices([ticker], period=LIVE_PERIOD)
-            feats = build_feature_dataset(prices)
+            feats = build_feature_dataset(prices, labeled=False)
             latest = feats.iloc[[-1]]
             proba = float(model.predict_proba(latest[FEATURE_COLUMNS + ["ticker"]])[0, 1])
             live[ticker] = {

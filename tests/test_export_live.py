@@ -29,3 +29,11 @@ def test_every_ticker_gets_a_live_prediction(monkeypatch):
     live = export._live_snapshot(_Model(), ["AAPL", "MSFT"])
     assert {t: v.get("error") for t, v in live.items()} == {"AAPL": None, "MSFT": None}
     assert all(v["price"] > 0 and v["proba"] == 0.6 for v in live.values())
+
+
+def test_live_prediction_uses_the_newest_day(monkeypatch):
+    """Its next-day outcome is unknown, which must not drop it as it does in training."""
+    monkeypatch.setattr(export, "fetch_prices", _fake_fetch)
+    live = export._live_snapshot(_Model(), ["AAPL"])
+    assert live["AAPL"]["asOf"] == "2026-12-28"
+    assert live["AAPL"]["price"] == round(float(_fake_fetch(["AAPL"], "2y")["close"].iloc[-1]), 4)
