@@ -27,6 +27,9 @@ from src.features import FEATURE_COLUMNS, build_feature_dataset
 
 ROOT = Path(__file__).parent.parent
 MODELS_DIR = ROOT / "models"
+# The live row needs every feature, and the 12-1 momentum one looks back 252 trading days. With
+# the "6mo" used here before, every row was dropped as incomplete and every ticker came out blank.
+LIVE_PERIOD = "2y"
 BACKTEST_PREDICTIONS_PATH = ROOT / "reports" / "backtest_predictions.csv"
 BACKTEST_METRICS_PATH = ROOT / "reports" / "backtest_metrics.json"
 DATA_QUALITY_PATH = ROOT / "reports" / "data_quality.json"
@@ -76,7 +79,7 @@ def _live_snapshot(model, tickers: list[str]) -> dict[str, dict]:
     live: dict[str, dict] = {}
     for ticker in tickers:
         try:
-            prices = fetch_prices([ticker], period="6mo")
+            prices = fetch_prices([ticker], period=LIVE_PERIOD)
             feats = build_feature_dataset(prices)
             latest = feats.iloc[[-1]]
             proba = float(model.predict_proba(latest[FEATURE_COLUMNS + ["ticker"]])[0, 1])
